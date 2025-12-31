@@ -1,0 +1,3 @@
+2025-12-30 12:12:512 WARN  FileSystemFontProvider :607 - New fonts found, font cache will be re-built
+2025-12-30 12:12:515 WARN  FileSystemFontProvider :360 - Building on-disk font cache, this may take a while
+2025-12-30 12:12:972 WARN  FileSystemFontProvider :363 - Finished building on-disk font cache, found 377 fonts
